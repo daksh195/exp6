@@ -1,7 +1,3 @@
-# Personal Information 
-Rahul Jaluthria 
-24BCY70054
-24BCY-3(A)
 # E-commerce Catalog (MongoDB Atlas + Mongoose)
 
 This project implements a nested product catalog schema with:
